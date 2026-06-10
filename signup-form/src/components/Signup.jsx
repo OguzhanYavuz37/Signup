@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-
+//kontrol kodları harici olarak değil burada bulunuyor.
 const validateEmail = (email) => {
   return /\S+@\S+\.\S+/.test(email);
 };
